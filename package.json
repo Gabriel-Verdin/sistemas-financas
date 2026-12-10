@@ -1,0 +1,19 @@
+{
+  "name": "controle-financeiro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@netlify/database": "^2.0.4",
+    "@netlify/functions": "^7.0.0",
+    "@netlify/identity": "^2.0.1",
+    "drizzle-orm": "^1.0.0-beta.22"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^1.0.0-beta.22",
+    "vite": "^8.4.2"
+  }
+}
