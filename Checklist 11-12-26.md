@@ -1,13 +1,13 @@
 
 ### Fase 0: Preparação
 
-- [ ] Criar a branch dev. O app atual na Vercel (branch main) continua no ar sem mudanças durante toda a migração.
+- [ X ] Criar a branch dev. O app atual na Vercel (branch main) continua no ar sem mudanças durante toda a migração.
 
-- [ ] Criar uma branch do banco no Neon. O backend Java em desenvolvimento aponta para essa cópia, e nunca para a produção.
+- [ X ] Criar uma branch do banco no Neon. O backend Java em desenvolvimento aponta para essa cópia, e nunca para a produção.
 
-- [ ] Fazer backup da produção. Rode pg_dump antes de qualquer migração.
+- [ X ] Fazer backup da produção. Rode pg_dump antes de qualquer migração.
 
-- [ ] Preparar o ambiente. Instale o JDK 21, um IDE (IntelliJ IDEA ou Android Studio) e o Maven ou o Gradle.
+- [ X ] Preparar o ambiente. Instale o JDK 21, um IDE (IntelliJ IDEA ou Android Studio) e o Maven ou o Gradle.
 
 ### Fase 1: Backend em Spring Boot
 
