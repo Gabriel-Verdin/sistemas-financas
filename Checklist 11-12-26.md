@@ -1,7 +1,7 @@
 
 ### Fase 0: Preparação
 
- - [ ] Criar a branch dev. O app atual na Vercel (branch main) continua no ar sem mudanças durante toda a migração.
+- [ ] Criar a branch dev. O app atual na Vercel (branch main) continua no ar sem mudanças durante toda a migração.
 
 - [ ] Criar uma branch do banco no Neon. O backend Java em desenvolvimento aponta para essa cópia, e nunca para a produção.
 
